@@ -1,0 +1,15 @@
+# Compilación de Maven (en la rama hotfix, el Paso 3 sí versiona target/ con los informes)
+target/
+
+# IDE
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -32,10 +32,8 @@ public final class TarifaEstandar implements Tarifa {
         long diasCompletos = minutos / MINUTOS_POR_DIA;
         long minutosDelUltimoDia = minutos % MINUTOS_POR_DIA;
 
-        BigDecimal total = BigDecimal.ZERO;
-        for (long dia = 0; dia < diasCompletos; dia++) {
-            total = total.add(costeDeUnDia(MINUTOS_POR_DIA, dia == 0));
-        }
+        // Un día completo siempre llega al tope (con o sin minutos gratis), así que no hace falta recorrerlos uno a uno
+        BigDecimal total = TOPE_DIARIO.multiply(BigDecimal.valueOf(diasCompletos));
         if (minutosDelUltimoDia > 0) {
             total = total.add(costeDeUnDia(minutosDelUltimoDia, diasCompletos == 0));
         }

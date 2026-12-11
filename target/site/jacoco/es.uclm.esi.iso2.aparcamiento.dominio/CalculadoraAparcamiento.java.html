@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>CalculadoraAparcamiento.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">ISO2 2026 · Grupo 3B2.02 · Testing · Problema 1 (coste de un aparcamiento)</a> &gt; <a href="index.source.html" class="el_package">es.uclm.esi.iso2.aparcamiento.dominio</a> &gt; <span class="el_source">CalculadoraAparcamiento.java</span></div><h1>CalculadoraAparcamiento.java</h1><pre class="source lang-java linenums">package es.uclm.esi.iso2.aparcamiento.dominio;
+
+import java.math.BigDecimal;
+import java.time.LocalDateTime;
+import java.util.Objects;
+
+/**
+ * Punto de entrada de la lógica de negocio. No sabe nada de la consola: la interfaz de usuario
+ * la recibe ya construida (inversión de dependencias).
+ */
+public final class CalculadoraAparcamiento {
+
+    private final Tarifa tarifa;
+
+    /**
+     * @param tarifa regla de precios que se aplica
+     */
+<span class="fc" id="L18">    public CalculadoraAparcamiento(Tarifa tarifa) {</span>
+<span class="fc" id="L19">        this.tarifa = Objects.requireNonNull(tarifa, &quot;La tarifa es obligatoria&quot;);</span>
+<span class="fc" id="L20">    }</span>
+
+    /**
+     * Método del enunciado: recibe la fecha y hora de los tickets de entrada y de salida
+     * y devuelve el coste total de la estancia.
+     *
+     * @param entrada fecha y hora del ticket de entrada
+     * @param salida  fecha y hora del ticket de salida
+     * @return coste en euros, con dos decimales
+     * @throws FechaNulaException                si alguna fecha es {@code null}
+     * @throws SalidaAnteriorAEntradaException si la salida es anterior a la entrada
+     */
+    public BigDecimal calcularCoste(LocalDateTime entrada, LocalDateTime salida) throws EstanciaInvalidaException {
+<span class="fc" id="L33">        return tarifa.calcularCoste(new Estancia(entrada, salida));</span>
+    }
+
+    /** @return explicación de la tarifa que se aplica */
+    public String descripcionTarifa() {
+<span class="fc" id="L38">        return tarifa.descripcion();</span>
+    }
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.16.202610240946</span></div></body></html>

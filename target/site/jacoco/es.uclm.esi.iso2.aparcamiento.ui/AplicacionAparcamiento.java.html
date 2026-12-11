@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>AplicacionAparcamiento.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">ISO2 2026 · Grupo 3B2.02 · Testing · Problema 1 (coste de un aparcamiento)</a> &gt; <a href="index.source.html" class="el_package">es.uclm.esi.iso2.aparcamiento.ui</a> &gt; <span class="el_source">AplicacionAparcamiento.java</span></div><h1>AplicacionAparcamiento.java</h1><pre class="source lang-java linenums">package es.uclm.esi.iso2.aparcamiento.ui;
+
+import java.math.BigDecimal;
+import java.time.LocalDateTime;
+import java.util.Locale;
+import java.util.Objects;
+
+import es.uclm.esi.iso2.aparcamiento.dominio.CalculadoraAparcamiento;
+import es.uclm.esi.iso2.aparcamiento.dominio.EstanciaInvalidaException;
+
+/**
+ * Diálogo con el usuario: pide los tickets, muestra el coste y pregunta si quiere calcular otro.
+ * Solo coordina; el cálculo lo hace {@link CalculadoraAparcamiento}.
+ */
+public class AplicacionAparcamiento {
+
+<span class="fc" id="L17">    private static final Locale ESPANOL = Locale.forLanguageTag(&quot;es-ES&quot;);</span>
+
+    private final Consola consola;
+    private final CalculadoraAparcamiento calculadora;
+    private final ConversorFechaHora conversor;
+
+<span class="fc" id="L23">    public AplicacionAparcamiento(Consola consola, CalculadoraAparcamiento calculadora, ConversorFechaHora conversor) {</span>
+<span class="fc" id="L24">        this.consola = Objects.requireNonNull(consola, &quot;consola&quot;);</span>
+<span class="fc" id="L25">        this.calculadora = Objects.requireNonNull(calculadora, &quot;calculadora&quot;);</span>
+<span class="fc" id="L26">        this.conversor = Objects.requireNonNull(conversor, &quot;conversor&quot;);</span>
+<span class="fc" id="L27">    }</span>
+
+    /**
+     * Ejecuta el programa hasta que el usuario no quiere calcular más o se acaba la entrada.
+     * Los mensajes van sin tildes para que se lean bien en cualquier consola de Windows (decisión D9).
+     */
+    public void ejecutar() {
+<span class="fc" id="L34">        consola.escribir(&quot;=== Aparcamiento - Calculo del coste de una estancia ===&quot;);</span>
+<span class="fc" id="L35">        consola.escribir(calculadora.descripcionTarifa());</span>
+        try {
+            do {
+<span class="fc" id="L38">                calcularUnaEstancia();</span>
+<span class="fc bfc" id="L39" title="All 2 branches covered.">            } while (quiereCalcularOtra());</span>
+<span class="fc" id="L40">        } catch (EntradaFinalizadaException e) {</span>
+<span class="fc" id="L41">            consola.escribir(&quot;&quot;);</span>
+<span class="fc" id="L42">        }</span>
+<span class="fc" id="L43">        consola.escribir(&quot;Hasta pronto!&quot;);</span>
+<span class="fc" id="L44">    }</span>
+
+    private void calcularUnaEstancia() {
+<span class="fc" id="L47">        LocalDateTime entrada = pedirFechaHora(&quot;Ticket de ENTRADA&quot;);</span>
+<span class="fc" id="L48">        LocalDateTime salida = pedirFechaHora(&quot;Ticket de SALIDA &quot;);</span>
+        try {
+<span class="fc" id="L50">            BigDecimal coste = calculadora.calcularCoste(entrada, salida);</span>
+<span class="fc" id="L51">            consola.escribir(&quot;Coste de la estancia: &quot; + enEuros(coste));</span>
+<span class="fc" id="L52">        } catch (EstanciaInvalidaException e) {</span>
+<span class="fc" id="L53">            consola.escribir(&quot;No se puede calcular el coste: &quot; + e.getMessage());</span>
+<span class="fc" id="L54">        }</span>
+<span class="fc" id="L55">    }</span>
+
+    /** Pide una fecha y hora hasta que el usuario escribe una válida. */
+    private LocalDateTime pedirFechaHora(String etiqueta) {
+        while (true) {
+<span class="fc" id="L60">            String texto = consola.leerLinea(etiqueta + &quot; (&quot; + ConversorFechaHora.PATRON + &quot;): &quot;);</span>
+            try {
+<span class="fc" id="L62">                return conversor.convertir(texto);</span>
+<span class="fc" id="L63">            } catch (FormatoFechaInvalidoException e) {</span>
+<span class="fc" id="L64">                consola.escribir(e.getMessage());</span>
+            }
+<span class="fc" id="L66">        }</span>
+    }
+
+    private boolean quiereCalcularOtra() {
+<span class="fc" id="L70">        String respuesta = consola.leerLinea(&quot;Calcular otra estancia? (s/n): &quot;);</span>
+<span class="fc bfc" id="L71" title="All 6 branches covered.">        return respuesta.equalsIgnoreCase(&quot;s&quot;) || respuesta.equalsIgnoreCase(&quot;si&quot;) || respuesta.equalsIgnoreCase(&quot;sí&quot;);</span>
+    }
+
+    /**
+     * @param importe importe con dos decimales
+     * @return el importe con coma decimal, por ejemplo {@code 12,50 EUR}
+     */
+    static String enEuros(BigDecimal importe) {
+<span class="fc" id="L79">        return String.format(ESPANOL, &quot;%.2f EUR&quot;, importe);</span>
+    }
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.16.202610240946</span></div></body></html>

@@ -1,0 +1,5 @@
+caso,entrada,salida,esperado,ticket
+MC-01,2026-12-05T10:00,2026-12-05T11:00,1.50,
+MC-02,,2026-12-05T11:00,FechaNulaException,entrada
+MC-03,2026-12-05T10:00,,FechaNulaException,salida
+MC-04,2026-12-05T10:00,2026-12-05T09:59:59,SalidaAnteriorAEntradaException,

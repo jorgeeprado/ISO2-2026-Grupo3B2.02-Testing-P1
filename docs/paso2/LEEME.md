@@ -14,9 +14,10 @@ Tablas del PDF [`ISO2-2026-Grupo3B2.02-Testing-P1.pdf`](../ISO2-2026-Grupo3B2.02
 ## Formato
 
 - Columnas `caso,entrada,salida,esperado,ticket` (en el conversor, `caso,texto,esperado`).
-- `entrada` y `salida` van en ISO-8601 (`2026-01-01T10:00`). Una celda vacía es `null`.
-- `esperado` es el importe en euros o el nombre de la excepción esperada.
+- `entrada` y `salida` van en ISO-8601 (`2026-12-05T10:00:00`). Una celda vacía es `null`.
+- `esperado` es el importe en euros (`20.00`) o el nombre de la excepción esperada (`FechaNulaException`), y `ticket` dice qué ticket provoca la excepción (`entrada` o `salida`).
+- En el conversor, `texto` es lo que se teclea (`05/12/2026 10:00`) y `esperado`, la fecha y hora que debe resultar.
 
 ## Relación con el Paso 3
 
-Son los mismos datos que leen los tests del Equipo 3 en `src/test/resources` (sin el prefijo `aparcamiento-`), con `@CsvFileSource(..., numLinesToSkip = 1)`. El Equipo 3 los pasó del PDF a CSV con [`docs/paso3/generar_casos.py`](../paso3/generar_casos.py), y en la revisión del 11/12 se comprobó que los 78 casos de las tablas 6 a 9 y los 16 `CV` coinciden con el PDF.
+Son los mismos datos que leen los tests del Equipo 3 en `src/test/resources` (sin el prefijo `aparcamiento-`), con `@CsvFileSource(..., numLinesToSkip = 1)`. El Equipo 3 los pasó del PDF a CSV con [`docs/paso3/generar_casos.py`](../paso3/generar_casos.py), y en la revisión del 11/12 se comprobó que coinciden con las tablas del PDF (los 78 casos de las tablas y los 16 `CV`).

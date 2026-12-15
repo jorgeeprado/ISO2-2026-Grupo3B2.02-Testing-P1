@@ -1,0 +1,13 @@
+GROUP,PACKAGE,CLASS,INSTRUCTION_MISSED,INSTRUCTION_COVERED,BRANCH_MISSED,BRANCH_COVERED,LINE_MISSED,LINE_COVERED,COMPLEXITY_MISSED,COMPLEXITY_COVERED,METHOD_MISSED,METHOD_COVERED
+ISO2 2026 · Grupo 3B2.02 · Testing · Problema 1 (coste de un aparcamiento),es.uclm.esi.iso2.aparcamiento.ui,AplicacionAparcamiento,0,129,0,8,0,31,0,11,0,7
+ISO2 2026 · Grupo 3B2.02 · Testing · Problema 1 (coste de un aparcamiento),es.uclm.esi.iso2.aparcamiento.ui,EntradaFinalizadaException,0,4,0,0,0,2,0,1,0,1
+ISO2 2026 · Grupo 3B2.02 · Testing · Problema 1 (coste de un aparcamiento),es.uclm.esi.iso2.aparcamiento.ui,ConversorFechaHora,0,29,0,2,0,8,0,4,0,3
+ISO2 2026 · Grupo 3B2.02 · Testing · Problema 1 (coste de un aparcamiento),es.uclm.esi.iso2.aparcamiento.ui,Consola,0,43,0,2,0,11,0,4,0,3
+ISO2 2026 · Grupo 3B2.02 · Testing · Problema 1 (coste de un aparcamiento),es.uclm.esi.iso2.aparcamiento.ui,FormatoFechaInvalidoException,0,6,0,0,0,2,0,1,0,1
+ISO2 2026 · Grupo 3B2.02 · Testing · Problema 1 (coste de un aparcamiento),es.uclm.esi.iso2.aparcamiento.dominio,TarifaEstandar,0,83,0,6,0,16,0,8,0,5
+ISO2 2026 · Grupo 3B2.02 · Testing · Problema 1 (coste de un aparcamiento),es.uclm.esi.iso2.aparcamiento.dominio,FechaNulaException,0,11,0,0,0,4,0,2,0,2
+ISO2 2026 · Grupo 3B2.02 · Testing · Problema 1 (coste de un aparcamiento),es.uclm.esi.iso2.aparcamiento.dominio,Estancia,0,64,0,10,0,16,0,9,0,4
+ISO2 2026 · Grupo 3B2.02 · Testing · Problema 1 (coste de un aparcamiento),es.uclm.esi.iso2.aparcamiento.dominio,SalidaAnteriorAEntradaException,0,4,0,0,0,2,0,1,0,1
+ISO2 2026 · Grupo 3B2.02 · Testing · Problema 1 (coste de un aparcamiento),es.uclm.esi.iso2.aparcamiento.dominio,CalculadoraAparcamiento,0,22,0,0,0,5,0,3,0,3
+ISO2 2026 · Grupo 3B2.02 · Testing · Problema 1 (coste de un aparcamiento),es.uclm.esi.iso2.aparcamiento.dominio,EstanciaInvalidaException,0,4,0,0,0,2,0,1,0,1
+ISO2 2026 · Grupo 3B2.02 · Testing · Problema 1 (coste de un aparcamiento),es.uclm.esi.iso2.aparcamiento,Main,0,23,0,0,0,4,0,1,0,1

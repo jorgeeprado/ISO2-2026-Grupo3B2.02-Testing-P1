@@ -1,0 +1,500 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="1.499" tests="437" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="25"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\7marc\Desktop\IsoTrabajo\Testing\ISO2-2026-Grupo3B2.02-Testing-P1\target\test-classes;C:\Users\7marc\Desktop\IsoTrabajo\Testing\ISO2-2026-Grupo3B2.02-Testing-P1\target\classes;C:\Users\7marc\.m2\repository\org\junit\jupiter\junit-jupiter\5.10.2\junit-jupiter-5.10.2.jar;C:\Users\7marc\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.2\junit-jupiter-api-5.10.2.jar;C:\Users\7marc\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\7marc\.m2\repository\org\junit\platform\junit-platform-commons\1.10.2\junit-platform-commons-1.10.2.jar;C:\Users\7marc\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\7marc\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.10.2\junit-jupiter-params-5.10.2.jar;C:\Users\7marc\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.2\junit-jupiter-engine-5.10.2.jar;C:\Users\7marc\.m2\repository\org\junit\platform\junit-platform-engine\1.10.2\junit-platform-engine-1.10.2.jar;"/>
+    <property name="java.vm.vendor" value="Eclipse Adoptium"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://adoptium.net/"/>
+    <property name="user.timezone" value="Europe/Madrid"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="25"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="ES"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-25.0.5.10002-hotspot\bin"/>
+    <property name="sun.java.command" value="C:\Users\7marc\AppData\Local\Temp\surefire2717245651627052726\surefirebooter-20261211183624785_3.jar C:\Users\7marc\AppData\Local\Temp\surefire2717245651627052726 2026-12-11T18-36-24_500-jvmRun1 surefire-20261211183624785_1tmp surefire_0-20261211183624785_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Users\7marc\Desktop\IsoTrabajo\Testing\ISO2-2026-Grupo3B2.02-Testing-P1\target\test-classes;C:\Users\7marc\Desktop\IsoTrabajo\Testing\ISO2-2026-Grupo3B2.02-Testing-P1\target\classes;C:\Users\7marc\.m2\repository\org\junit\jupiter\junit-jupiter\5.10.2\junit-jupiter-5.10.2.jar;C:\Users\7marc\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.2\junit-jupiter-api-5.10.2.jar;C:\Users\7marc\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\7marc\.m2\repository\org\junit\platform\junit-platform-commons\1.10.2\junit-platform-commons-1.10.2.jar;C:\Users\7marc\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\7marc\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.10.2\junit-jupiter-params-5.10.2.jar;C:\Users\7marc\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.2\junit-jupiter-engine-5.10.2.jar;C:\Users\7marc\.m2\repository\org\junit\platform\junit-platform-engine\1.10.2\junit-platform-engine-1.10.2.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\7marc"/>
+    <property name="user.language" value="es"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-11-17"/>
+    <property name="java.home" value="C:\Program Files\Eclipse Adoptium\jdk-25.0.5.10002-hotspot"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\7marc\Desktop\IsoTrabajo\Testing\ISO2-2026-Grupo3B2.02-Testing-P1"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\7marc\AppData\Local\Temp\surefire2717245651627052726\surefirebooter-20261211183624785_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="25.0.5.1+2-LTS"/>
+    <property name="user.name" value="7marc"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Temurin-25.0.5.1+2"/>
+    <property name="localRepository" value="C:\Users\7marc\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
+    <property name="java.io.tmpdir" value="C:\Users\7marc\AppData\Local\Temp\"/>
+    <property name="java.version" value="25.0.5.1"/>
+    <property name="user.dir" value="C:\Users\7marc\Desktop\IsoTrabajo\Testing\ISO2-2026-Grupo3B2.02-Testing-P1"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-25.0.5.10002-hotspot\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Users\7marc\bin;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\local\bin;C:\Program Files\Git\usr\bin;C:\Program Files\Git\usr\bin;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\bin;C:\Users\7marc\bin;C:\Program Files\Eclipse Adoptium\jdk-25.0.5.10002-hotspot\bin;C:\Program Files\Eclipse Adoptium\jdk-21.0.12.101-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0;C:\WINDOWS\System32\OpenSSH;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA app\NvDLISR;C:\Program Files\Kathara;C:\Program Files\Microsoft SQL Server\150\Tools\Binn;C:\Program Files\dotnet;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\Autofirma\Autofirma;C:\Program Files\Git\cmd;C:\Program Files\nodejs;C:\Program Files\WSL;C:\Program Files\GitHub CLI;C:\Program Files\Eclipse Adoptium\jdk-25.0.5.10002-hotspot\bin;C:\Program Files\Eclipse Adoptium\jdk-21.0.12.101-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0;C:\WINDOWS\System32\OpenSSH;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA app\NvDLISR;C:\Program Files\Kathara;C:\Program Files\Microsoft SQL Server\150\Tools\Binn;C:\Program Files\dotnet;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\Autofirma\Autofirma;C:\Program Files\Git\cmd;C:\Program Files\nodejs;C:\Program Files\WSL;C:\Program Files\Eclipse Adoptium\jdk-21.0.12.101-hotspot\bin;C:\Program Files\Eclipse Adoptium\jdk-25.0.4.101-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0;C:\WINDOWS\System32\OpenSSH;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA app\NvDLISR;C:\Program Files\Kathara;C:\Program Files\Microsoft SQL Server\150\Tools\Binn;C:\Program Files\dotnet;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\Autofirma\Autofirma;C:\Program Files\Git\cmd;C:\Program Files\nodejs;C:\Program Files\WSL;C:\Users\7marc\AppData\Local\Microsoft\WindowsApps;C:\Users\7marc\AppData\Local\JetBrains\Toolbox\scripts;C:\Users\7marc\AppData\Local\Microsoft\WindowsApps;C:\Users\7marc\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\7marc\.dotnet\tools;C:\Users\7marc\AppData\Local\Microsoft\WinGet\Packages\GitHub.Copilot_Microsoft.Winget.Source_8wekyb3d8bbwe;C:\Users\7marc\AppData\Local\Python\bin;C:\Users\7marc\AppData\Roaming\npm;C:\Users\7marc\.m2\wrapper\dists\apache-maven-3.9.16\0daed3be3ebd1c706f0e69e8b07c6b73f5cc4ea3dfce72a8d0ec2e849ca2ddb0\bin;C:\Users\7marc\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;C:\Program Files\OpenSSL-Win64\bin;C:\Users\7marc\.local\bin;C:\Program Files\Git\usr\bin\vendor_perl;C:\Program Files\Git\usr\bin\core_perl;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Eclipse Adoptium"/>
+    <property name="java.vm.version" value="25.0.5.1+2-LTS"/>
+    <property name="stdin.encoding" value="Cp1252"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="69.0"/>
+  </properties>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-001" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.075"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-002" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.004"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-003" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.003"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-004" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.003"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-005" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.003"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-006" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.003"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-007" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-008" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.003"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-009" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.003"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-010" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-011" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.003"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-012" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.003"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-013" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.003"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-014" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-015" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-016" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.003"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-017" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.003"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-018" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.003"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-019" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-020" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-021" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-022" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-023" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-024" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-025" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.003"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-026" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-027" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.003"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-028" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-029" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.003"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-030" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-031" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-032" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.004"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-033" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-034" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.003"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-035" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.005"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-036" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-037" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-038" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-039" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-040" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-041" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-042" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.004"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-043" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-044" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-045" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-046" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.005"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-047" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-048" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-049" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-050" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-051" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-052" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-053" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.003"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-054" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.004"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-055" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-056" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-057" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-058" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-059" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-060" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-061" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.003"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-062" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-063" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-064" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.003"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-065" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.003"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-066" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-067" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-068" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-069" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-070" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-071" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-072" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-073" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.004"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-074" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-075" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-076" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.003"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-077" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-078" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-079" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-080" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-081" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.003"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-082" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-083" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-084" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-085" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-086" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-087" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-088" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-089" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-090" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-091" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.003"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-092" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-093" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-094" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-095" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-096" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-097" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-098" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-099" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-100" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-101" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-102" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-103" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.003"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-104" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-105" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-106" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-107" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-108" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-109" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-110" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-111" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-112" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-113" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-114" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-115" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-116" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-117" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-118" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-119" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-120" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-121" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-122" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-123" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-124" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-125" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.003"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-126" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-127" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-128" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.004"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-129" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-130" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-131" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-132" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-133" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-134" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-135" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-136" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-137" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-138" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-139" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-140" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-141" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.003"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-142" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-143" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-144" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-145" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-146" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-147" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-148" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-149" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-150" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-151" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-152" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-153" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-154" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-155" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-156" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-157" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-158" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-159" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-160" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-161" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-162" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-163" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-164" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-165" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-166" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-167" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-168" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-169" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-170" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-171" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-172" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-173" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-174" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-175" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-176" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-177" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-178" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-179" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-180" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-181" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.007"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-182" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-183" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-184" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-185" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-186" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-187" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-188" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-189" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-190" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-191" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-192" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-193" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-194" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-195" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-196" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-197" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-198" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-199" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-200" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-201" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-202" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-203" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-204" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-205" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-206" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-207" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-208" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-209" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-210" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-211" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-212" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-213" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-214" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-215" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-216" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-217" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-218" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-219" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-220" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-221" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-222" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-223" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-224" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-225" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-226" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-227" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-228" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-229" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-230" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-231" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-232" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-233" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-234" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-235" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-236" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-237" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-238" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-239" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-240" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-241" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-242" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-243" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-244" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-245" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-246" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-247" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-248" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-249" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-250" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-251" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-252" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-253" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-254" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-255" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-256" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-257" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-258" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.003"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-259" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-260" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.003"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-261" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-262" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-263" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-264" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-265" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-266" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-267" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-268" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-269" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-270" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-271" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-272" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-273" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-274" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-275" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-276" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-277" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-278" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-279" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-280" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-281" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-282" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-283" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-284" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-285" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-286" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-287" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-288" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-289" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-290" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-291" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-292" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-293" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-294" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-295" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-296" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-297" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-298" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-299" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-300" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-301" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-302" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-303" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-304" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-305" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-306" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-307" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-308" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-309" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-310" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-311" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-312" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-313" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-314" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-315" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-316" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-317" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-318" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-319" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-320" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-321" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-322" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-323" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.003"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-324" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-325" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-326" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-327" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-328" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-329" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-330" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-331" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-332" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-333" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-334" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-335" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-336" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-337" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-338" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-339" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-340" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-341" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-342" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-343" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-344" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-345" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-346" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-347" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-348" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-349" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-350" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-351" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-352" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-353" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-354" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-355" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-356" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-357" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-358" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-359" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-360" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-361" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-362" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-363" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-364" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-365" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-366" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-367" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-368" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-369" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-370" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-371" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-372" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-373" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-374" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-375" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-376" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-377" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-378" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.005"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-379" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-380" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-381" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-382" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-383" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-384" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-385" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-386" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-387" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-388" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-389" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-390" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-391" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-392" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-393" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.004"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-394" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-395" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-396" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-397" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-398" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-399" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-400" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-401" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-402" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-403" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-404" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-405" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-406" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-407" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-408" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-409" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-410" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-411" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-412" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-413" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-414" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-415" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-416" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-417" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-418" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-419" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-420" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-421" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-422" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-423" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-424" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-425" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-426" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-427" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-428" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-429" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-430" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-431" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-432" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-433" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.003"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-434" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-435" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-436" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.003"/>
+  <testcase name="calcularCoste(String, String, String, String, String) CB-437" classname="es.uclm.esi.iso2.aparcamiento.dominio.CombinatoriaTest" time="0.001"/>
+</testsuite>

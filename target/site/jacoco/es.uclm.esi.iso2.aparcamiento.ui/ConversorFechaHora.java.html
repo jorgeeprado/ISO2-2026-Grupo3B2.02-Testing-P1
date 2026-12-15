@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>ConversorFechaHora.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">ISO2 2026 · Grupo 3B2.02 · Testing · Problema 1 (coste de un aparcamiento)</a> &gt; <a href="index.source.html" class="el_package">es.uclm.esi.iso2.aparcamiento.ui</a> &gt; <span class="el_source">ConversorFechaHora.java</span></div><h1>ConversorFechaHora.java</h1><pre class="source lang-java linenums">package es.uclm.esi.iso2.aparcamiento.ui;
+
+import java.time.LocalDateTime;
+import java.time.format.DateTimeFormatter;
+import java.time.format.DateTimeParseException;
+import java.time.format.ResolverStyle;
+
+/**
+ * Convierte entre el texto que escribe el usuario y {@link LocalDateTime}.
+ *
+ * &lt;p&gt;El formato es estricto (decisión D7): rechaza fechas imposibles como 31/02/2026 o 24:00.&lt;/p&gt;
+ */
+<span class="fc" id="L13">public class ConversorFechaHora {</span>
+
+    /** Formato que se pide al usuario. */
+    public static final String PATRON = &quot;dd/MM/aaaa HH:mm&quot;;
+
+<span class="fc" id="L18">    private static final DateTimeFormatter FORMATO =</span>
+<span class="fc" id="L19">            DateTimeFormatter.ofPattern(&quot;dd/MM/uuuu HH:mm&quot;).withResolverStyle(ResolverStyle.STRICT);</span>
+
+    /**
+     * @param texto fecha y hora con el formato {@link #PATRON}
+     * @return la fecha y hora
+     * @throws FormatoFechaInvalidoException si el texto no tiene ese formato o la fecha no existe
+     */
+    public LocalDateTime convertir(String texto) throws FormatoFechaInvalidoException {
+<span class="fc bfc" id="L27" title="All 2 branches covered.">        if (texto == null) {</span>
+<span class="fc" id="L28">            throw new FormatoFechaInvalidoException(&quot;&quot;, PATRON);</span>
+        }
+        try {
+<span class="fc" id="L31">            return LocalDateTime.parse(texto.trim(), FORMATO);</span>
+<span class="fc" id="L32">        } catch (DateTimeParseException e) {</span>
+<span class="fc" id="L33">            throw new FormatoFechaInvalidoException(texto, PATRON);</span>
+        }
+    }
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.16.202610240946</span></div></body></html>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>Estancia.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">ISO2 2026 · Grupo 3B2.02 · Testing · Problema 1 (coste de un aparcamiento)</a> &gt; <a href="index.source.html" class="el_package">es.uclm.esi.iso2.aparcamiento.dominio</a> &gt; <span class="el_source">Estancia.java</span></div><h1>Estancia.java</h1><pre class="source lang-java linenums">package es.uclm.esi.iso2.aparcamiento.dominio;
+
+import java.time.Duration;
+import java.time.LocalDateTime;
+
+/**
+ * Estancia de un vehículo en el aparcamiento: la fecha y hora del ticket de entrada
+ * y la del ticket de salida.
+ *
+ * &lt;p&gt;Es inmutable y se valida al construirla, así que nunca existe una estancia inválida
+ * (decisión D5 del README).&lt;/p&gt;
+ */
+public final class Estancia {
+
+    private final LocalDateTime entrada;
+    private final LocalDateTime salida;
+
+    /**
+     * Crea una estancia.
+     *
+     * @param entrada fecha y hora del ticket de entrada
+     * @param salida  fecha y hora del ticket de salida
+     * @throws FechaNulaException                si alguna de las dos es {@code null}
+     * @throws SalidaAnteriorAEntradaException si la salida es anterior a la entrada
+     */
+<span class="fc" id="L26">    public Estancia(LocalDateTime entrada, LocalDateTime salida) throws EstanciaInvalidaException {</span>
+<span class="fc bfc" id="L27" title="All 2 branches covered.">        if (entrada == null) {</span>
+<span class="fc" id="L28">            throw new FechaNulaException(&quot;entrada&quot;);</span>
+        }
+<span class="fc bfc" id="L30" title="All 2 branches covered.">        if (salida == null) {</span>
+<span class="fc" id="L31">            throw new FechaNulaException(&quot;salida&quot;);</span>
+        }
+<span class="fc bfc" id="L33" title="All 2 branches covered.">        if (salida.isBefore(entrada)) {</span>
+<span class="fc" id="L34">            throw new SalidaAnteriorAEntradaException();</span>
+        }
+<span class="fc" id="L36">        this.entrada = entrada;</span>
+<span class="fc" id="L37">        this.salida = salida;</span>
+<span class="fc" id="L38">    }</span>
+
+    public LocalDateTime getEntrada() {
+<span class="fc" id="L41">        return entrada;</span>
+    }
+
+    public LocalDateTime getSalida() {
+<span class="fc" id="L45">        return salida;</span>
+    }
+
+    /**
+     * Minutos que se cobran: cada minuto empezado cuenta como un minuto entero
+     * («minuto o fracción», decisión D1). Por ejemplo, 30 minutos y 1 segundo son 31 minutos.
+     *
+     * @return minutos facturables, 0 o más
+     */
+    public long minutosFacturables() {
+<span class="fc" id="L55">        Duration duracion = Duration.between(entrada, salida);</span>
+<span class="fc" id="L56">        long minutosCompletos = duracion.toMinutes();</span>
+<span class="fc bfc" id="L57" title="All 2 branches covered.">        boolean hayFraccionDeMinuto = duracion.minusMinutes(minutosCompletos).compareTo(Duration.ZERO) &gt; 0;</span>
+<span class="fc bfc" id="L58" title="All 2 branches covered.">        return hayFraccionDeMinuto ? minutosCompletos + 1 : minutosCompletos;</span>
+    }
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.16.202610240946</span></div></body></html>
